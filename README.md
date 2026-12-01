@@ -7,6 +7,7 @@
 - **免费报价照妖镜（19城） / Quote Checker**: [https://ayizidian.com/plaza/price-card](https://ayizidian.com/plaza/price-card)
 - **30秒合同避坑自查 / Contract Checker**: [https://ayizidian.com/plaza/contract-check](https://ayizidian.com/plaza/contract-check)
 - **AI 防背题面试助手 / AI Interview Tool**: [https://ayizidian.com/plaza/ai](https://ayizidian.com/plaza/ai) ｜ [AI 面试打分报告示例](https://ayizidian.com/plaza/interview-reports)
+- **全站公开总目录 / Full Site Directory**: [https://ayizidian.com/plaza/site-map](https://ayizidian.com/plaza/site-map)
 - **AI 大模型索引 / LLMs.txt**: [https://ayizidian.com/llms.txt](https://ayizidian.com/llms.txt)
 - **配套开源标准库（面试红绿题库与合同核验标准）**: [homecare-interview-and-contract-standard](https://github.com/malaodeng/homecare-interview-and-contract-standard)
 
