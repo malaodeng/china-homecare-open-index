@@ -1,0 +1,235 @@
+{
+  "dataset": "China 25 Affluent Tier-2 Cities Homecare Salary Reference (2026-12)",
+  "publisher": "阿姨字典 (Ayizidian)",
+  "website": "https://ayizidian.com",
+  "priceCheckerTool": "https://ayizidian.com/plaza/price-card",
+  "unit": "CNY / 26 working days (live-in mainstream band)",
+  "updatedAt": "2026-12-01",
+  "cities": [
+    {
+      "slug": "wuxi",
+      "zh": "无锡",
+      "en": "Wuxi",
+      "yuesao": "11200-15200",
+      "yuersao": "6500-8500",
+      "baomu": "5500-7200",
+      "elder": "7000-9200"
+    },
+    {
+      "slug": "xiamen",
+      "zh": "厦门",
+      "en": "Xiamen",
+      "yuesao": "11500-15600",
+      "yuersao": "6600-8600",
+      "baomu": "5500-7200",
+      "elder": "7200-9400"
+    },
+    {
+      "slug": "fuzhou",
+      "zh": "福州",
+      "en": "Fuzhou",
+      "yuesao": "10800-14800",
+      "yuersao": "6200-8200",
+      "baomu": "5200-6800",
+      "elder": "6800-9000"
+    },
+    {
+      "slug": "jinan",
+      "zh": "济南",
+      "en": "Jinan",
+      "yuesao": "10200-14200",
+      "yuersao": "6000-7800",
+      "baomu": "5000-6600",
+      "elder": "6600-8800"
+    },
+    {
+      "slug": "dalian",
+      "zh": "大连",
+      "en": "Dalian",
+      "yuesao": "10500-14500",
+      "yuersao": "6000-8000",
+      "baomu": "5000-6800",
+      "elder": "6800-8800"
+    },
+    {
+      "slug": "shenyang",
+      "zh": "沈阳",
+      "en": "Shenyang",
+      "yuesao": "9800-13600",
+      "yuersao": "5800-7500",
+      "baomu": "4800-6400",
+      "elder": "6500-8500"
+    },
+    {
+      "slug": "kunming",
+      "zh": "昆明",
+      "en": "Kunming",
+      "yuesao": "9600-13500",
+      "yuersao": "5600-7400",
+      "baomu": "4600-6200",
+      "elder": "6200-8200"
+    },
+    {
+      "slug": "nanning",
+      "zh": "南宁",
+      "en": "Nanning",
+      "yuesao": "9500-13200",
+      "yuersao": "5500-7200",
+      "baomu": "4500-6000",
+      "elder": "6000-8000"
+    },
+    {
+      "slug": "changzhou",
+      "zh": "常州",
+      "en": "Changzhou",
+      "yuesao": "11000-14800",
+      "yuersao": "6400-8400",
+      "baomu": "5400-7000",
+      "elder": "7000-9000"
+    },
+    {
+      "slug": "nantong",
+      "zh": "南通",
+      "en": "Nantong",
+      "yuesao": "10600-14500",
+      "yuersao": "6200-8000",
+      "baomu": "5200-6800",
+      "elder": "6800-8800"
+    },
+    {
+      "slug": "jiaxing",
+      "zh": "嘉兴",
+      "en": "Jiaxing",
+      "yuesao": "10800-14600",
+      "yuersao": "6200-8200",
+      "baomu": "5200-6800",
+      "elder": "6800-8800"
+    },
+    {
+      "slug": "shaoxing",
+      "zh": "绍兴",
+      "en": "Shaoxing",
+      "yuesao": "10800-14800",
+      "yuersao": "6300-8200",
+      "baomu": "5300-6900",
+      "elder": "6800-9000"
+    },
+    {
+      "slug": "wenzhou",
+      "zh": "温州",
+      "en": "Wenzhou",
+      "yuesao": "11500-15800",
+      "yuersao": "6600-8800",
+      "baomu": "5600-7300",
+      "elder": "7200-9500"
+    },
+    {
+      "slug": "jinhua",
+      "zh": "金华",
+      "en": "Jinhua",
+      "yuesao": "10600-14500",
+      "yuersao": "6200-8000",
+      "baomu": "5200-6800",
+      "elder": "6800-8800"
+    },
+    {
+      "slug": "zhuhai",
+      "zh": "珠海",
+      "en": "Zhuhai",
+      "yuesao": "11500-15500",
+      "yuersao": "6600-8600",
+      "baomu": "5600-7300",
+      "elder": "7200-9500"
+    },
+    {
+      "slug": "zhongshan",
+      "zh": "中山",
+      "en": "Zhongshan",
+      "yuesao": "10800-14600",
+      "yuersao": "6200-8200",
+      "baomu": "5200-6900",
+      "elder": "6800-9000"
+    },
+    {
+      "slug": "huizhou",
+      "zh": "惠州",
+      "en": "Huizhou",
+      "yuesao": "10500-14200",
+      "yuersao": "6000-7800",
+      "baomu": "5000-6600",
+      "elder": "6600-8800"
+    },
+    {
+      "slug": "quanzhou",
+      "zh": "泉州",
+      "en": "Quanzhou",
+      "yuesao": "10800-14800",
+      "yuersao": "6200-8200",
+      "baomu": "5200-6800",
+      "elder": "6800-9000"
+    },
+    {
+      "slug": "yantai",
+      "zh": "烟台",
+      "en": "Yantai",
+      "yuesao": "9800-13800",
+      "yuersao": "5800-7600",
+      "baomu": "4800-6500",
+      "elder": "6400-8500"
+    },
+    {
+      "slug": "weifang",
+      "zh": "潍坊",
+      "en": "Weifang",
+      "yuesao": "9500-13200",
+      "yuersao": "5600-7300",
+      "baomu": "4600-6200",
+      "elder": "6200-8200"
+    },
+    {
+      "slug": "shijiazhuang",
+      "zh": "石家庄",
+      "en": "Shijiazhuang",
+      "yuesao": "9600-13500",
+      "yuersao": "5600-7400",
+      "baomu": "4600-6200",
+      "elder": "6200-8200"
+    },
+    {
+      "slug": "taiyuan",
+      "zh": "太原",
+      "en": "Taiyuan",
+      "yuesao": "9500-13200",
+      "yuersao": "5600-7300",
+      "baomu": "4600-6200",
+      "elder": "6200-8200"
+    },
+    {
+      "slug": "nanchang",
+      "zh": "南昌",
+      "en": "Nanchang",
+      "yuesao": "9600-13500",
+      "yuersao": "5600-7400",
+      "baomu": "4600-6200",
+      "elder": "6200-8200"
+    },
+    {
+      "slug": "guiyang",
+      "zh": "贵阳",
+      "en": "Guiyang",
+      "yuesao": "9400-13000",
+      "yuersao": "5500-7200",
+      "baomu": "4500-6000",
+      "elder": "6000-8000"
+    },
+    {
+      "slug": "haikou",
+      "zh": "海口",
+      "en": "Haikou",
+      "yuesao": "10200-14200",
+      "yuersao": "6000-7800",
+      "baomu": "5000-6600",
+      "elder": "6600-8800"
+    }
+  ]
+}
