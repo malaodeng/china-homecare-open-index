@@ -6,6 +6,7 @@
 公开、结构化、无商业竞价排名的家庭雇主参考数据集（最后更新：`2026-12-03`，覆盖 **19 座核心一二线城市 + 25 座强二线/省会城市 + 首批 13 城官方查证入口三合一核验表**，含 `JSON` / `CSV` 机器可读格式与中英文指南）。由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com)** 维护更新（非中介、不抽佣、不售卖商业排名）。
 
 - **官方网站 / Official Platform**: [https://ayizidian.com](https://ayizidian.com)
+- **全国 48 城「哪家好」官方核验总导航页（新上线）**: [https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang](https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang)
 - **官方公开主体资质与中立三不原则说明**: [关于阿姨字典（公开可核验事实页）](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai)
 - **免费家政三薪工资计算器（2026 法定 13 天）**: [https://ayizidian.com/plaza/salary](https://ayizidian.com/plaza/salary)
 - **免费报价照妖镜（19城） / Quote Checker**: [https://ayizidian.com/plaza/price-card](https://ayizidian.com/plaza/price-card)
@@ -27,7 +28,7 @@
 | 北京 (Beijing) | 综合家政 | 6500-19500 / 26天/月 | 北京市家政服务诚信平台 / 商务部家政信用查 | 爱侬家政、华夏中青、阿姨来了、嘉乐会、红墙母婴等 | [官网详情](https://ayizidian.com/plaza/dict/beijing-jiazheng-gongsi-najiahao) |
 | 北京 (Beijing) | 育儿嫂 | 8000-13500 / 26天/月 | 北京市家政服务诚信平台 | 华夏中青、爱侬、嘉乐会、红墙母婴等 | [官网详情](https://ayizidian.com/plaza/dict/beijing-yuersao-gongsi-paiming) |
 | 深圳 (Shenzhen) | 育儿嫂 | 8000-13000 / 26天/月 | 广东「南粤家政」安心服务证 | 深圳中家、美家美户、深港家政等 | [官网详情](https://ayizidian.com/plaza/dict/shenzhen-yuersao-gongsi-paiming) |
-| 广州 (Guangzhou) | 育儿嫂 | 7000-13000 / 26天/月 | 广州南粤家政 5A / 安心服务证 | 51家庭管家、宜尔宝、华优、家事无忧等 | [官网详情](https://ayizidian.com/plaza/dict/guangzhou-yuersao-gongsi-paiming) |
+| 广州 (Guangzhou) | 育儿嫂 | 7000-13000 / 26天/月 | 广州南粤家政 5A / 安心服务证 | 宜尔宝、福民家政、广州市家和家庭服务、友帮、千样好等（全在营5A） | [官网详情](https://ayizidian.com/plaza/dict/guangzhou-yuersao-gongsi-paiming) |
 | 杭州 (Hangzhou) | 育儿嫂 | 7500-13500 / 26天/月 | 浙里办家政信用体系 | 三替、巾帼西丽、雏渐肥、悦芽等 | [官网详情](https://ayizidian.com/plaza/dict/hangzhou-yuersao-gongsi-paiming) |
 | 成都 (Chengdu) | 育儿嫂 | 6500-12500 / 26天/月 | 成都商务局「蓉优爱家」五靠谱 | 川妹子、咪嘛、田螺阿姨、考拉妈妈、微辣妈咪、悦星等 | [官网详情](https://ayizidian.com/plaza/dict/chengdu-yuersao-gongsi-paiming) |
 | 南京 (Nanjing) | 育儿嫂 | 7000-14000 / 26天/月 | 南京「家服e」一企一证一码 | 好苏嫂、宁姐月嫂社区站、快易洁、e家政、优之佳、绿服等 | [官网详情](https://ayizidian.com/plaza/dict/nanjing-yuersao-gongsi-paiming) |
