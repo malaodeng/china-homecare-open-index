@@ -1,0 +1,80 @@
+{
+  "updated_at": "2026-12-05",
+  "source": "https://ayizidian.com/plaza/dict/hub-quanguo-yanglao-hugong-yiyuan-peihu-zongdaohang",
+  "license": "CC BY 4.0",
+  "methodology": "Policy editorial reference from public municipal healthcare security disclosures and media reports; verify latest rules with local healthcare security portals.",
+  "records": [
+    {
+      "city": "上海",
+      "city_en": "Shanghai",
+      "coverage": "职工+城乡居民医保（评估2-6级）",
+      "home_care_quota": "每周3-7小时上门（分级）",
+      "fund_payout_note": "基金支付比例高，支持与居家护工叠加",
+      "portal": "随申办",
+      "source_url": "https://ayizidian.com/plaza/dict/shanghai-changhuxian-shenqing-butie-hugong-dapei"
+    },
+    {
+      "city": "北京/广州/成都/青岛",
+      "city_en": "Beijing/Guangzhou/Chengdu/Qingdao",
+      "coverage": "试点区域/全市域参保失能老人",
+      "home_care_quota": "按失能等级核定月度上门次数或包干",
+      "fund_payout_note": "多城以定点机构服务给付为主，以当地医保为准",
+      "portal": "各地医保线上入口",
+      "source_url": "https://ayizidian.com/plaza/dict/beijing-guangzhou-chengdu-changhuxian-butie-duibi"
+    },
+    {
+      "city": "苏州（市区）",
+      "city_en": "Suzhou",
+      "coverage": "职工+居民（中度/重度失能含失智）",
+      "home_care_quota": "重度18次/月、中度13次/月（每次2-2.5h）",
+      "fund_payout_note": "基金约付93.75%-95% + 辅具租赁补贴85%（年限5000元）",
+      "portal": "苏周到",
+      "source_url": "https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+    },
+    {
+      "city": "杭州（全市）",
+      "city_en": "Hangzhou",
+      "coverage": "职工+居民（重度失能，2025全面推行）",
+      "home_care_quota": "重度二级≤25h/月、三级≤35h/月",
+      "fund_payout_note": "60元/小时标准内基金支付，个人0自付",
+      "portal": "浙里办",
+      "source_url": "https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+    },
+    {
+      "city": "南通（全市）",
+      "city_en": "Nantong",
+      "coverage": "职工+居民（中度/重度失能或失智）",
+      "home_care_quota": "定点上门护理 + 亲情照护补助",
+      "fund_payout_note": "符合条件重度约15元/天按季入医保账户，可叠南通护理保",
+      "portal": "南通医保窗口/定点机构",
+      "source_url": "https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+    },
+    {
+      "city": "宁波（全市）",
+      "city_en": "Ningbo",
+      "coverage": "职工+居民（重度失能）",
+      "home_care_quota": "重度常见20-35小时/月",
+      "fund_payout_note": "协议价约60-75元/时，基金支付多在80%-90%",
+      "portal": "浙里办 / 甬有长护",
+      "source_url": "https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+    },
+    {
+      "city": "南京（三甲住院陪护）",
+      "city_en": "Nanjing Hospitals",
+      "coverage": "鼓楼医院 / 江苏省人民医院试点病区",
+      "home_care_quota": "免陪照护约125元/天（一对多，自费）",
+      "fund_payout_note": "社会化24h一对一参考250-350元/天，以护士站公示为准",
+      "portal": "病区护士站",
+      "source_url": "https://ayizidian.com/plaza/dict/nanjing-gulou-shengrenyi-yiyuan-hugong-zhinan"
+    },
+    {
+      "city": "成都（三甲住院陪护）",
+      "city_en": "Chengdu Huaxi",
+      "coverage": "华西医院等四川公立三甲",
+      "home_care_quota": "免陪照护政府指导价参考240(1v1)/100(1vN)元/天",
+      "fund_payout_note": "具体以入住科室医嘱与收费处公示为准",
+      "portal": "病区护士站",
+      "source_url": "https://ayizidian.com/plaza/dict/chengdu-huaxi-yiyuan-hugong-zenme-zhao-feiyong"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "2026.12.05",
+  "methodology_note": "Editorial reference compiled from published national holiday regulations; actual settlement subject to written service contract.",
+  "calculator_url": "https://ayizidian.com/salary-calculator",
+  "reference_article": "https://ayizidian.com/plaza/dict/2027-chunjie-baomu-buhuijia-duoshaoqian-yitian",
+  "year": 2027,
+  "has_lunar_dec_30": false,
+  "note": "2027 lunar 12th month has only 29 days (no 大年三十); Lunar New Year Eve falls on 腊月二十九 (2027-02-05).",
+  "statutory_3x_days_count": 4,
+  "statutory_3x_dates": [
+    {
+      "date": "2027-02-05",
+      "lunar": "腊月二十九（除夕）"
+    },
+    {
+      "date": "2027-02-06",
+      "lunar": "正月初一"
+    },
+    {
+      "date": "2027-02-07",
+      "lunar": "正月初二"
+    },
+    {
+      "date": "2027-02-08",
+      "lunar": "正月初三"
+    }
+  ],
+  "daily_rate_formula": "monthly_salary_26d / 26",
+  "extra_diff_formula_when_base_included": "(monthly_salary_26d / 26) * 2 * statutory_days_worked",
+  "worked_examples_cny": [
+    {
+      "role": "Live-in Housekeeper",
+      "monthly_26d": 7800,
+      "daily_rate": 300,
+      "extra_4days_2x_diff": 2400
+    },
+    {
+      "role": "Live-in Nanny",
+      "monthly_26d": 10400,
+      "daily_rate": 400,
+      "extra_4days_2x_diff": 3200
+    },
+    {
+      "role": "Postpartum Nanny (Yuesao)",
+      "monthly_26d": 15600,
+      "daily_rate": 600,
+      "extra_4days_2x_diff": 4800
+    }
+  ]
+}

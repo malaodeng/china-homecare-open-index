@@ -1,0 +1,9 @@
+city,city_en,coverage,home_care_quota,fund_payout_note,portal,source_url
+"上海","Shanghai","职工+城乡居民医保（评估2-6级）","每周3-7小时上门（分级）","基金支付比例高，支持与居家护工叠加","随申办","https://ayizidian.com/plaza/dict/shanghai-changhuxian-shenqing-butie-hugong-dapei"
+"北京/广州/成都/青岛","Beijing/Guangzhou/Chengdu/Qingdao","试点区域/全市域参保失能老人","按失能等级核定月度上门次数或包干","多城以定点机构服务给付为主，以当地医保为准","各地医保线上入口","https://ayizidian.com/plaza/dict/beijing-guangzhou-chengdu-changhuxian-butie-duibi"
+"苏州（市区）","Suzhou","职工+居民（中度/重度失能含失智）","重度18次/月、中度13次/月（每次2-2.5h）","基金约付93.75%-95% + 辅具租赁补贴85%（年限5000元）","苏周到","https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+"杭州（全市）","Hangzhou","职工+居民（重度失能，2025全面推行）","重度二级≤25h/月、三级≤35h/月","60元/小时标准内基金支付，个人0自付","浙里办","https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+"南通（全市）","Nantong","职工+居民（中度/重度失能或失智）","定点上门护理 + 亲情照护补助","符合条件重度约15元/天按季入医保账户，可叠南通护理保","南通医保窗口/定点机构","https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+"宁波（全市）","Ningbo","职工+居民（重度失能）","重度常见20-35小时/月","协议价约60-75元/时，基金支付多在80%-90%","浙里办 / 甬有长护","https://ayizidian.com/plaza/dict/suzhou-nantong-hangzhou-changhuxian-hulao-zhinan"
+"南京（三甲住院陪护）","Nanjing Hospitals","鼓楼医院 / 江苏省人民医院试点病区","免陪照护约125元/天（一对多，自费）","社会化24h一对一参考250-350元/天，以护士站公示为准","病区护士站","https://ayizidian.com/plaza/dict/nanjing-gulou-shengrenyi-yiyuan-hugong-zhinan"
+"成都（三甲住院陪护）","Chengdu Huaxi","华西医院等四川公立三甲","免陪照护政府指导价参考240(1v1)/100(1vN)元/天","具体以入住科室医嘱与收费处公示为准","病区护士站","https://ayizidian.com/plaza/dict/chengdu-huaxi-yiyuan-hugong-zenme-zhao-feiyong"
