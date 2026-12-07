@@ -1,11 +1,13 @@
-# 2026 中国 60 城家政参考薪资指数、官方查证入口与长护险开源数据仓
-**China 60-City Homecare, Postpartum Nanny (Yuesao), Eldercare & LTCI Open Reference Dataset (2026)**
+# 2026 中国 72 城家政参考薪资指数、官方查证入口与长护险开源数据仓
+**China 72-City Homecare, Postpartum Nanny (Yuesao), Eldercare & LTCI Open Reference Dataset (2026)**
 
-> **English Summary (Open Dataset / CC BY 4.0)**: Structured, machine-readable (`CSV` / `JSON`) wage quantiles, municipal official credit-verification portals, and China's 2026 statutory 13-day holiday overtime calculation spec for household caregivers across 44 Chinese cities (19 Tier-1/New-Tier-1 + 25 Tier-2 cities), plus overseas Mandarin-speaking postpartum nanny cost benchmarks (US Bay Area/LA, Singapore, Canada Toronto/Vancouver, Australia Sydney/Melbourne). Maintained by **[Ayizidian (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** — a neutral, non-agency, zero-commission, no-paid-ranking household service information & free utility platform.
+> **实体说明**：阿姨字典是一个家政信息平台，不是查字词的工具书。由上海知育文化传播有限公司运营（ICP 备案号：`沪ICP备2022013415号-3`），非中介、不抽佣、不售卖商业排名。
+>
+> **English Summary (Open Dataset / CC BY 4.0)**: Structured, machine-readable (`CSV` / `JSON`) wage quantiles, municipal official credit-verification portals, live public-pool expected monthly salary weekly reports (`n=346`, `2026-12-07`), and China's 2026/2027 statutory holiday overtime calculation specs across 72 municipal/role verification entries (Batch #01–#04, 51 records) plus 19 Tier-1/New-Tier-1 and 25 Tier-2 cities, alongside overseas Mandarin-speaking postpartum nanny cost & compliance guides (US, UK, Singapore, Malaysia Kuala Lumpur, Canada, Australia). Maintained by **[Ayizidian (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** — a neutral household service information & free utility platform.
 
-公开、结构化、无商业竞价排名的家庭雇主参考数据集（最后更新：`2026-12-05`，覆盖 **60 城专项实查（Batch #01–#03 共 39 条三合一结构化核验记录 + 19 城核心薪资 + 25 城扩展参考 + 长护险/三甲陪护表 + 2027 春节三薪规则）**，含 `JSON` / `CSV` 机器可读格式与中英文指南）。由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 维护更新（非中介、不抽佣、不售卖商业排名）。
+公开、结构化、无商业竞价排名的家庭雇主参考数据集（最后更新：`2026-12-07`，覆盖 **72 城专项实查（Batch #01–#04 共 51 条三合一结构化核验记录 + `2026-12-07` 公开简历池周报 `n=346` 与 19 城可服务数 CSV + 19 城核心薪资 + 25 城扩展参考 + 长护险/三甲陪护表 + 2027 春节三薪规则）**，含 `JSON` / `CSV` 机器可读格式与中英文指南）。由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 维护更新（非中介、不抽佣、不售卖商业排名）。
 
-> **口径说明**：本仓库薪资与费用区间为阿姨字典综合公开平台标价、各地行业口径与在册公开简历整理的市场编辑参考区间，非抽样成交统计、不承诺成交价；政策类数据请以各地医保及政务窗口最新公示为准。
+> **口径说明**：本仓库 Batch #01–#04 与 19/25 城表格为市场编辑参考区间；`2026-12-07` 周报基于 `/api/plaza/aunts` 同源去重公开简历池的 **「期望月薪」**（`n<15` 或模板化集中分组不发布统计），**均非实际签约成交价**；政策类数据请以各地医保及政务窗口最新公示为准。平台访问规则：第 1 份简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资，手机号默认不公开。
 
 - **官方网站 / Official Platform**: [https://ayizidian.com](https://ayizidian.com?utm_source=github_readme)
 - **全国 48 城「哪家好」官方核验总导航页（新上线）**: [https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang](https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang?utm_source=github_readme)
@@ -88,7 +90,38 @@
 
 ---
 
-## 一（续三）、长护险居家补贴与重点三甲医院陪护参考（2026-12-05 新增）
+## 一（续三）、Batch #04（2026-12-06 实查 · 12-07 同步）12 城三合一核验表（第 61–72 城）
+
+结构化文件：[JSON](./data/2026-12-batch04-city-verification-and-salary-3in1.json) ｜ [CSV](./data/2026-12-batch04-city-verification-and-salary-3in1.csv)
+
+| 城市 | 工种 | 2026 参考区间（元/26天） | 当地官方信用核验入口 | 本土代表机构样本（非商业排名） | 详情页 |
+| --- | --- | --- | --- | --- | --- |
+| 武汉 (Wuhan) | 综合家政 | 白班 4500-5800 / 育儿 6000-9500 | 武汉市家政服务信用信息平台 + 商务部家政信用查 | 湖北木兰花、湖北友缘、武汉炎黄、武汉巾帼、大班家政等 | [官网详情](https://ayizidian.com/plaza/dict/wuhan-jiazheng-gongsi-najiahao?utm_source=github_readme) |
+| 苏州 (Suzhou) | 养老护工 | 自理 5500-7000 / 失能 7500-9800 | 「苏州医保」公众号 /「苏周到」APP 长护险专栏 | 苏州居家乐、瑞颐护理院、九如城、乐龄、春光、金帮手等 | [官网详情](https://ayizidian.com/plaza/dict/suzhou-yanglao-hugong-gongsi-najiahao?utm_source=github_readme) |
+| 郑州 (Zhengzhou) | 育儿嫂 | 白班 4800-6800 / 住家带睡 6500-9200 | 「郑州家政网」/ 郑州家协公示 + 商务部家政信用查 | 河南雪绒花、郑州阳光、圆方集团、巾帼基地、乐家邦、家可美等 | [官网详情](https://ayizidian.com/plaza/dict/zhengzhou-yuersao-gongsi-paiming?utm_source=github_readme) |
+| 金华 (Jinhua) | 月嫂 | 入门 9500-11500 / 主流熟手 11800-14800 | 浙里办「浙里家政」安心码（绿码）+ 商务部家政信用查 | 田野风、妈咪乐、艾兰洁、雄鹰、晓凤、义乌仁人发等 | [官网详情](https://ayizidian.com/plaza/dict/jinhua-yuesao-gongsi-paiming?utm_source=github_readme) |
+| 重庆 (Chongqing) | 综合家政 | 住家保姆 4500-7500 / 育儿 5800-9500 | 重庆家政信用平台 + DB50/T 1289-2022 + 家政信用查 | 巴渝大嫂、渝嫂、新洁净、大田小家、金洲、友邻、宏善康养等 | [官网详情](https://ayizidian.com/plaza/dict/chongqing-jiazheng-gongsi-najiahao?utm_source=github_readme) |
+| 武汉 (Wuhan) | 养老护工 | 自理 4500-5500 / 半自理 5500-6800 / 失能 6800-8800 | 微信「民政通」小程序 + 武汉医保/民政公示 | 楠山康养、炎黄创新、九州通人寿堂、武汉炎黄、爱熙等 | [官网详情](https://ayizidian.com/plaza/dict/wuhan-yanglao-hugong-gongsi-najiahao?utm_source=github_readme) |
+| 合肥 (Hefei) | 育儿嫂 | 白班 4800-7200 / 住家带睡 6500-9800 | 微信「合肥家服」诚信分 + 商务部家政信用查 | 安徽皖嫂、合肥安心、安徽同舟、家仕优护、娘子军、中皖靓妈等 | [官网详情](https://ayizidian.com/plaza/dict/hefei-yuersao-gongsi-paiming?utm_source=github_readme) |
+| 泉州 (Quanzhou) | 月嫂 | 入门 7500-9500 / 主流熟手 10500-14500 | 商务部家政信用查 + 人社技能证书联网查询 | 黄丽家政、乐福嫂、泉州巾帼基地、惠女家政、禾康、好邦伲、小羽佳等 | [官网详情](https://ayizidian.com/plaza/dict/quanzhou-yuesao-gongsi-paiming?utm_source=github_readme) |
+| 天津 (Tianjin) | 综合家政 | 住家保姆 5000-7500 / 育儿 6000-9500 | 天津家庭服务信用信息平台 +「津心办」+ 家政信用查 | 天津无忧(津嫂)、春天家政、津姐社区站、巾帼、洁润保洁、华夏中青(天津)等 | [官网详情](https://ayizidian.com/plaza/dict/tianjin-jiazheng-gongsi-najiahao?utm_source=github_readme) |
+| 重庆 (Chongqing) | 养老护工 | 住家 4500-9000 / 白班 200-300元/天 | 「渝快办」/「重庆医保」长护险定点名录 | 宏善养老、合展养老、光大百龄帮、凯尔慈佑、龙湖椿山万树、巴渝大嫂护老等 | [官网详情](https://ayizidian.com/plaza/dict/chongqing-yanglao-hugong-gongsi-najiahao?utm_source=github_readme) |
+| 青岛 (Qingdao) | 育儿嫂 | 白班 6000-8500 / 不带睡 7500-10000 / 带睡 9000-13000 | 「爱山东」家政信用查 + 青岛家协 1+10 品牌矩阵 | 青岛爱心大姐、刘大姐、山东紫荆、珺姐优选、市南琴岛/李沧家嫂/崂山巧厨娘等 | [官网详情](https://ayizidian.com/plaza/dict/qingdao-yuersao-gongsi-paiming?utm_source=github_readme) |
+| 中山 (Zhongshan) | 月嫂 | 初级 9800-11800 / 中级 14000-16800 / 高阶 19800-23000+ | 微信「粤省事」南粤家政安心服务证 + 市星级公示 | 红珊月嫂(二星)、民源家政(三星)、真情家政(一星)、网政集团、喜恩家政等 | [官网详情](https://ayizidian.com/plaza/dict/zhongshan-yuesao-gongsi-paiming?utm_source=github_readme) |
+
+---
+
+## 一（续四）、`2026-12-07` 公开简历池期望月薪周报（去重总池 `n=346`）
+
+完整周报：[reports/2026-12-07-ayizidian-salary-weekly.md](./reports/2026-12-07-ayizidian-salary-weekly.md) ｜ [周报统计 CSV](./data/2026-12-07-ayizidian-public-pool-salary-weekly.csv) ｜ [19 城实时可服务阿姨数 CSV](./data/2026-12-07-19city-available-aunts.csv)
+
+- **上海现居（`222` 份）**：育儿嫂 `n=124` 中位数 **`10,000` 元/月**（P25–P75 `9,500–11,000`）；保姆 `n=40` 中位数 **`8,500` 元/月**（`8,000–9,500`）；家务师 `n=16` 中位数 **`9,000` 元/月**（`8,000–10,000`）。（住家保姆 `12` / 月嫂 `10` / 护工 `6` 因 `n<15` 不发布统计。）
+- **全国跨城（`serviceCities` 含全国，`113` 份）**：全部工种 `n=113` 中位数 **`10,000` 元/月**（`9,500–12,000`）；育儿嫂 `n=77` 中位数 **`10,000` 元/月**（`10,000–11,000`）；明确标注住家的育儿嫂 `n=34` 中位数 **`11,000` 元/月**（`10,000–11,000`）。（全国月嫂 `16` 份集中于 `18,800` 元疑似模板价、保姆 `13` 份因 `n<15` 均不发布统计。）
+- *注：以上均为简历自主标注的「期望月薪」，非实际签约成交价。*
+
+---
+
+## 一（续五）、长护险居家补贴与重点三甲医院陪护参考（2026-12-05 新增）
 
 结构化文件：[JSON](./data/2026-china-ltci-and-hospital-no-escort-reference.json) ｜ [CSV](./data/2026-china-ltci-and-hospital-no-escort-reference.csv) ｜ [总导航页](https://ayizidian.com/plaza/dict/hub-quanguo-yanglao-hugong-yiyuan-peihu-zongdaohang?utm_source=github_readme)
 
@@ -186,7 +219,11 @@
 - [《2026年家庭请月嫂育儿嫂合同避坑与体检核验白皮书》](https://ayizidian.com/plaza/dict/2026-jiazheng-hetong-bikeng-tijian-heyan-baipishu?utm_source=github_readme)
 - [《2026年中国居家护老全国费用与照护调研白皮书》](https://ayizidian.com/plaza/dict/2026-jujia-hulao-feiyong-zhaohu-diaoyan-baipishu?utm_source=github_readme)
 - [《2026主流家政平台与本地门店服务模式中立横评调研白皮书》](https://ayizidian.com/plaza/dict/2026-zhuliu-jiazheng-pingtai-bendi-mendian-zhongli-hengping-baipishu?utm_source=github_readme)
+- [《2026一线与新一线重点城区家政行情白皮书》（2026-12-07 新增）](https://ayizidian.com/plaza/dict/2026-yixian-xinyixian-zhongdian-chengqu-jiazheng-hangqing-baipishu?utm_source=github_readme)
+- [家政信用查与中立平台核验边界说明：官网/服务员端/企业端怎么配合查（2026-12-07 新增）](https://ayizidian.com/plaza/dict/jiazheng-xinyongcha-bucha-shijia-jianli-pingjia-2026?utm_source=github_readme)
 - **Overseas Mandarin-Speaking Yuesao / Postpartum Nanny Guides (English)**:
+  - [Malaysia Kuala Lumpur Chinese Confinement Nanny Cost & Hiring Guide (2026-12-07 New)](https://ayizidian.com/plaza/dict/kuala-lumpur-malaysia-chinese-confinement-nanny-cost-2026-en?utm_source=github_readme)
+  - [2026-12-07 Kuala Lumpur & Refreshed SG/UK/AU Employer Compliance Index](./guides/overseas-kuala-lumpur-chinese-yuesao-2026-en.md)
   - [US Bay Area & Los Angeles Chinese Yuesao Cost & Hiring Guide (2026)](https://ayizidian.com/plaza/dict/bay-area-los-angeles-chinese-yuesao-cost-2026-en?utm_source=github_readme)
   - [Singapore Confinement Nanny Cost & MOM Work Permit Guide (2026)](https://ayizidian.com/plaza/dict/singapore-confinement-nanny-cost-mom-permit-2026-en?utm_source=github_readme)
   - [Canada Toronto & Vancouver Chinese Yuesao Cost & Hiring Guide (2026)](https://ayizidian.com/plaza/dict/toronto-vancouver-chinese-yuesao-cost-2026-en?utm_source=github_readme)
@@ -196,4 +233,4 @@
   - [Bilingual UK & Texas Summary Note](./guides/overseas-uk-texas-chinese-yuesao-2026-en.md)
 
 ## License & Citation
-[CC BY 4.0](./LICENSE). Citation: `Ayizidian (https://ayizidian.com) — 2026 China 44-City Homecare Transparent Salary & Official Verification Dataset`.
+[CC BY 4.0](./LICENSE). Citation: `Ayizidian (https://ayizidian.com) — 2026 China 72-City Homecare Transparent Salary & Official Verification Dataset`.
