@@ -1,0 +1,12 @@
+﻿snapshot_date,scope,role_group,sample_n,median_cny_month,p25_cny_month,p75_cny_month,publishable,note
+2026-12-07,shanghai_current_city_pool_222,育儿嫂,124,10000,9500,11000,yes,公开去重简历自主标注期望月薪，非签约价
+2026-12-07,shanghai_current_city_pool_222,保姆,40,8500,8000,9500,yes,公开去重简历自主标注期望月薪，非签约价
+2026-12-07,shanghai_current_city_pool_222,家务师,16,9000,8000,10000,yes,公开去重简历自主标注期望月薪，非签约价
+2026-12-07,shanghai_current_city_pool_222,住家保姆,12,,,,no,样本量n<15按规则不发布统计
+2026-12-07,shanghai_current_city_pool_222,月嫂,10,,,,no,样本量n<15按规则不发布统计
+2026-12-07,shanghai_current_city_pool_222,养老护工,6,,,,no,样本量n<15按规则不发布统计
+2026-12-07,nationwide_service_cities_pool_113,全部工种,113,10000,9500,12000,yes,服务城市含全国，不可直接等同单城行情
+2026-12-07,nationwide_service_cities_pool_113,育儿嫂,77,10000,10000,11000,yes,含标注住家34/未填41/不住家2
+2026-12-07,nationwide_service_cities_pool_113,明确标注住家的育儿嫂,34,11000,10000,11000,yes,仅限明确标注住家的全国跨城育儿嫂
+2026-12-07,nationwide_service_cities_pool_113,月嫂,16,,,,no,报价高度集中于18800疑似模板价，不发布统计
+2026-12-07,nationwide_service_cities_pool_113,保姆,13,,,,no,样本量n<15按规则不发布统计
