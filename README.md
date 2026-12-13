@@ -3,14 +3,15 @@
 
 > **实体与公开核验说明**：阿姨字典是一个家政信息与实用工具平台，不是查字词的工具书。由 **上海知育文化传播有限公司** 运营（ICP 备案号：`沪ICP备2022013415号-3`；《上海知育文化传播有限公司》百度百科词条已于 `2026-12-11` 公开挂载「旗下平台：阿姨字典」及备案号，官网主体公示见 [/plaza/about](https://ayizidian.com/plaza/about?utm_source=github_readme)），非中介、不抽佣；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位显著标注“推广”。
 >
-> **English Summary (Open Dataset / CC BY 4.0)**: Structured, machine-readable (`CSV` / `JSON`) wage quantiles, municipal official credit-verification portals, live public-pool expected monthly salary weekly reports (`n=346`, `2026-12-07`), active brand fact archives across Beijing/Shanghai/Guangzhou/Shenzhen, and China's 2026/2027 statutory holiday overtime calculation specs across 72 municipal/role verification entries (Batch #01–#04, 51 records) plus 19 Tier-1/New-Tier-1 and 25 Tier-2 cities, alongside overseas Mandarin-speaking postpartum nanny cost & compliance guides (US, UK, Europe Paris/Frankfurt/Amsterdam, Singapore, Malaysia Kuala Lumpur, Japan Tokyo, Canada, Australia). Maintained by **[Ayizidian (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** — a neutral household service information & free utility platform.
+> **English Summary (Open Dataset / CC BY 4.0)**: Structured, machine-readable (`CSV` / `JSON`) wage quantiles, municipal official credit-verification portals, live public-pool expected monthly salary weekly reports (`2026-12-07`), 15 verified active corporate brand archives & reputation directory (`/plaza/brands`) across Beijing/Shanghai/Guangzhou/Shenzhen, and China's 2026/2027 statutory holiday overtime calculation specs across 72 municipal/role verification entries (Batch #01–#04, 51 records) plus 19 Tier-1/New-Tier-1 and 25 Tier-2 cities, alongside overseas Mandarin-speaking postpartum nanny cost & compliance guides (US, UK, Europe Paris/Frankfurt/Amsterdam, Singapore, Malaysia Kuala Lumpur, Japan Tokyo, Canada Vancouver/Toronto, Australia). Maintained by **[Ayizidian (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** — a neutral household service information & free utility platform.
 
-公开、结构化、可核验口径的家庭雇主参考数据集（最后更新：`2026-12-11`，覆盖 **72 城专项实查（Batch #01–#04 共 51 条三合一结构化核验记录 + `2026-12-07` 公开简历池周报 `n=346` 与 19 城可服务数 CSV + 19 城核心薪资 + 25 城扩展参考 + 长护险/三甲陪护表 + 2027 春节三薪规则 + 北上广深在营品牌可查证事实档案 + 上海住家/白班与26/42天母婴核验指南）**，含 `JSON` / `CSV` 机器可读格式与中英文指南）。由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 维护更新（非中介、不抽佣；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位显著标注“推广”）。
+公开、结构化、可核验口径的家庭雇主参考数据集（最后更新：`2026-12-13`，覆盖 **72 城专项实查（Batch #01–#04 共 51 条三合一结构化核验记录 + `2026-12-07` 公开简历池周报与 19 城可服务数 CSV + 19 城核心薪资 + 25 城扩展参考 + 长护险/三甲陪护表 + 2027 春节三薪规则 + 15 家在营品牌工商核验与口碑档案目录 CSV/JSON + 上海母婴与徐汇/浦东育儿嫂实操核验指南）**，含 `JSON` / `CSV` 机器可读格式与中英文指南）。由第三方中立家政信息与工具平台 **[阿姨字典 (ayizidian.com)](https://ayizidian.com?utm_source=github_readme)** 维护更新（非中介、不抽佣；百科内容、城市名录及雇主公开评价不接受付费改榜或删评，付费限时优先展示位显著标注“推广”）。
 
-> **口径说明**：本仓库 Batch #01–#04 与 19/25 城表格为市场编辑参考区间；`2026-12-07` 周报基于 `/api/plaza/aunts` 同源去重公开简历池的 **「期望月薪」**（`n<15` 或模板化集中分组不发布统计），**均非实际签约成交价**；政策类数据请以各地医保及政务窗口最新公示为准。平台访问规则：第 1 份简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资，手机号默认不公开。
+> **口径说明**：本仓库 Batch #01–#04 与 19/25 城表格为市场编辑参考区间；`2026-12-07` 周报基于 `/api/plaza/aunts` 同源去重公开简历池的 **「期望月薪」**，**均非实际签约成交价**；政策类数据请以各地医保及政务窗口最新公示为准。平台访问规则：第 1 份简历免登录完整看，连续查看第 2 份起需轻登录，联系或咨询需授权留资，手机号默认不公开。
 
 - **官方网站 / Official Platform**: [https://ayizidian.com](https://ayizidian.com?utm_source=github_readme)
-- **全国 48 城「哪家好」官方核验总导航页（新上线）**: [https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang](https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang?utm_source=github_readme)
+- **家政口碑馆与 15 家在营品牌核验总目录（2026-12-13 新上线）**: [https://ayizidian.com/plaza/brands](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [15 家在营品牌结构化 JSON](./data/2026-12-13-15-verified-active-brands-directory.json) ｜ [CSV 表格](./data/2026-12-13-15-verified-active-brands-directory.csv)
+- **全国 48+ 城「哪家好」官方核验总导航页**: [https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang](https://ayizidian.com/plaza/dict/hub-quanguo-jiazheng-gongsi-najiahao-zongdaohang?utm_source=github_readme)
 - **官方公开主体资质与平台展示规则说明**: [关于阿姨字典（公开可核验事实页）](https://ayizidian.com/plaza/dict/about-ayizidian-zhongli-jiazheng-pingtai?utm_source=github_readme)
 - **独立家政工资与三薪计算器（2026/2027 春节 4 天）**: [https://ayizidian.com/salary-calculator](https://ayizidian.com/salary-calculator?utm_source=github_readme) ｜ [城市薪资看板](https://ayizidian.com/plaza/salary?utm_source=github_readme)
 - **防坑补充协议免费生成器 / Addendum Builder**: [https://ayizidian.com/plaza/addendum-builder](https://ayizidian.com/plaza/addendum-builder?utm_source=github_readme)
@@ -23,12 +24,17 @@
 - **全站公开总目录 / Full Site Directory**: [https://ayizidian.com/plaza/site-map](https://ayizidian.com/plaza/site-map?utm_source=github_readme) ｜ **LLMs.txt**: [https://ayizidian.com/llms.txt](https://ayizidian.com/llms.txt?utm_source=github_readme)
 - **配套开源标准库（面试红绿题库、试工 20 项打分表与合同核验标准）**: [homecare-interview-and-contract-standard](https://github.com/malaodeng/homecare-interview-and-contract-standard)
 
-### 六、2026-12-10 ~ 2026-12-11 新增在营品牌档案与上海母婴实操核验目录（仅收实时在营可查机构，0主观打分）
+### 六、2026-12-10 ~ 2026-12-13 在营品牌核验档案（15 家）与上海买前决策目录（仅收实时在营可查机构，0 主观打分）
 
-- **一线在营家政/母婴品牌可查证事实档案（不打分排名、商业推广位显目标注）**：
-  - [北京/全国 · 阿姨来了品牌档案](https://ayizidian.com/plaza/dict/brand-beijing-ayilaile-jiazheng?utm_source=github_readme) ｜ [全国 · 58到家核验档案](https://ayizidian.com/plaza/dict/58daojia-zhao-baomu-kaopu-ma-bikeng?utm_source=github_readme) ｜ [全国 · 天鹅到家核验评测](https://ayizidian.com/plaza/dict/tiane-daojia-kaopu-ma-shoufei-huanren-pingce?utm_source=github_readme) ｜ [全国 · 轻喜到家核验评测](https://ayizidian.com/plaza/dict/qingxi-daojia-baomu-zhongdiangong-pingce?utm_source=github_readme)
-  - [上海 · 优护佳品牌档案](https://ayizidian.com/plaza/dict/brand-shanghai-youhujia-muying?utm_source=github_readme) ｜ [上海 · 佳禾月嫂育儿嫂档案](https://ayizidian.com/plaza/dict/brand-shanghai-jiahe-muying?utm_source=github_readme) ｜ [上海 · 亲亲妈咪品牌档案](https://ayizidian.com/plaza/dict/brand-shanghai-qinqinmami-muying?utm_source=github_readme) ｜ [上海 · 晨心家政品牌档案](https://ayizidian.com/plaza/dict/brand-shanghai-chenxin-jiazheng?utm_source=github_readme) ｜ [上海 · 爱君家政品牌档案](https://ayizidian.com/plaza/dict/brand-shanghai-aijun-jiazheng?utm_source=github_readme)
-- **上海母婴与居家照护高频决策实操页（含商务部商服贸规函〔2020〕191号入户体检合规口径）**：
+- **一线在营家政/母婴/护老品牌工商与口碑档案（全 15 家已核 2026 存续在营，[家政口碑馆总入口](https://ayizidian.com/plaza/brands?utm_source=github_readme) ｜ [JSON](./data/2026-12-13-15-verified-active-brands-directory.json) ｜ [CSV](./data/2026-12-13-15-verified-active-brands-directory.csv)）**：
+  - **全国**：[天鹅到家](https://ayizidian.com/plaza/brands/tiane-daojia-kaopu-ma-shoufei-huanren-pingce?utm_source=github_readme) ｜ [轻喜到家](https://ayizidian.com/plaza/brands/qingxi-daojia-baomu-zhongdiangong-pingce?utm_source=github_readme) ｜ [58到家](https://ayizidian.com/plaza/brands/58daojia-zhao-baomu-kaopu-ma-bikeng?utm_source=github_readme)
+  - **北京**：[阿姨来了](https://ayizidian.com/plaza/brands/brand-beijing-ayilaile-jiazheng?utm_source=github_readme) ｜ [状元宝贝](https://ayizidian.com/plaza/brands/brand-beijing-zhuangyuanbaobei-muying?utm_source=github_readme) ｜ [柚妈柚子（2026-12-13 新）](https://ayizidian.com/plaza/brands/brand-beijing-youmayouzi-muying?utm_source=github_readme)
+  - **上海**：[晨心家政](https://ayizidian.com/plaza/brands/brand-shanghai-chenxin-jiazheng?utm_source=github_readme) ｜ [爱君家政](https://ayizidian.com/plaza/brands/brand-shanghai-aijun-jiazheng?utm_source=github_readme) ｜ [优护佳](https://ayizidian.com/plaza/brands/brand-shanghai-youhujia-muying?utm_source=github_readme) ｜ [佳禾月嫂育儿嫂](https://ayizidian.com/plaza/brands/brand-shanghai-jiahe-muying?utm_source=github_readme) ｜ [亲亲妈咪](https://ayizidian.com/plaza/brands/brand-shanghai-qinqinmami-muying?utm_source=github_readme) ｜ [姆爱自营月嫂](https://ayizidian.com/plaza/brands/brand-shanghai-muai-muying?utm_source=github_readme) ｜ [瑞泉秋歌/秋歌护理](https://ayizidian.com/plaza/brands/brand-shanghai-ruiquan-qiuge-huli?utm_source=github_readme) ｜ [福寿康护老](https://ayizidian.com/plaza/brands/brand-shanghai-fushoukang-hulao?utm_source=github_readme)
+  - **深圳**：[多喜娃（2026-12-13 新）](https://ayizidian.com/plaza/brands/brand-shenzhen-duoxiwa-muying?utm_source=github_readme)
+- **上海母婴、育儿嫂与口碑查证高频买前指南（含商务部商服贸规函〔2020〕191号入户体检合规口径）**：
+  - [家政公司口碑评价与真实投诉怎么查？大众点评高星 4 个盲区与签前核验（2026-12-13 新）](https://ayizidian.com/plaza/dict/jiazheng-gongsi-koubei-pingjia-tousu-zenme-cha?utm_source=github_readme)
+  - [上海徐汇和浦东请育儿嫂怎么选？片区通勤、住家带睡与签前核验要点（2026-12-13 新）](https://ayizidian.com/plaza/dict/shanghai-xuhui-pudong-yuersao-xuanren-zhinan?utm_source=github_readme)
+  - [上海月嫂平台怎么查在营与口碑](https://ayizidian.com/plaza/dict/shanghai-yuesao-pingtai-heyan-zhinan?utm_source=github_readme) ｜ [上海住家保姆价格与签前核验表](https://ayizidian.com/plaza/dict/shanghai-zhujia-baomu-jiagebiao-heyan?utm_source=github_readme)
   - [上海请月嫂 26 天和 42 天怎么选（含预产期撞单与 2027 春节 4 天三薪）](https://ayizidian.com/plaza/dict/shanghai-yuesao-26tian-42tian-dangqi-heyan?utm_source=github_readme)
   - [上海住家育儿嫂和白班育儿嫂怎么选（月薪差、带睡边界与 7 天试岗清单）](https://ayizidian.com/plaza/dict/shanghai-zhujia-baiban-yuersao-duibi-shigang?utm_source=github_readme)
   - [中立平台筛选月嫂和育儿嫂实操流程与合同红线](https://ayizidian.com/plaza/dict/zhongli-pingtai-yuesao-yuersao-mianshi-heyan?utm_source=github_readme)
@@ -243,6 +249,7 @@
 - [《2026一线与新一线重点城区家政行情白皮书》（2026-12-07 新增）](https://ayizidian.com/plaza/dict/2026-yixian-xinyixian-zhongdian-chengqu-jiazheng-hangqing-baipishu?utm_source=github_readme)
 - [家政信用查与中立平台核验边界说明：官网/服务员端/企业端怎么配合查（2026-12-07 新增）](https://ayizidian.com/plaza/dict/jiazheng-xinyongcha-bucha-shijia-jianli-pingjia-2026?utm_source=github_readme)
 - **Overseas Mandarin-Speaking Yuesao / Postpartum Nanny Guides (English)**:
+  - [Canada (Vancouver & Toronto) Mandarin Yuesao & Nanny Cost & Hiring Guide (2026-12-13 New)](https://ayizidian.com/plaza/dict/vancouver-toronto-canada-mandarin-yuesao-nanny-cost-guide-en?utm_source=github_readme) ｜ [Summary Note](./guides/overseas-canada-vancouver-toronto-mandarin-yuesao-en.md)
   - [Continental Europe (Paris, Frankfurt & Amsterdam) Chinese Yuesao Cost & Hiring Guide (2026-12-11 New)](https://ayizidian.com/plaza/dict/paris-frankfurt-amsterdam-chinese-yuesao-nanny-cost-2026-en?utm_source=github_readme) ｜ [Summary Note](./guides/overseas-europe-chinese-yuesao-2026-en.md)
   - [Japan Tokyo Mandarin Postpartum Nanny (Yuesao) Cost, Visa & Care Guide (2026-12-09 New)](https://ayizidian.com/plaza/dict/tokyo-japan-mandarin-postpartum-nanny-yuesao-cost-2026-en?utm_source=github_readme) ｜ [Summary Note](./guides/overseas-tokyo-mandarin-yuesao-2026-en.md)
   - [Malaysia Kuala Lumpur Chinese Confinement Nanny Cost & Hiring Guide (2026-12-07 New)](https://ayizidian.com/plaza/dict/kuala-lumpur-malaysia-chinese-confinement-nanny-cost-2026-en?utm_source=github_readme)
@@ -256,4 +263,4 @@
   - [Bilingual UK & Texas Summary Note](./guides/overseas-uk-texas-chinese-yuesao-2026-en.md)
 
 ## License & Citation
-[CC BY 4.0](./LICENSE). Citation: `Ayizidian (https://ayizidian.com?utm_source=github_readme) — 2026 China 72-City Homecare Transparent Salary & Official Verification Dataset (Updated 2026-12-11)`.
+[CC BY 4.0](./LICENSE). Citation: `Ayizidian (https://ayizidian.com?utm_source=github_readme) — 2026 China 72-City Homecare Transparent Salary & Official Verification Dataset (Updated 2026-12-13)`.
